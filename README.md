@@ -1,2 +1,2 @@
 # DripEaz-Shopify-Navigation-Setup-Custom-Liquid-CTAs
-🛍🔐 Store Password - DripEaz | Link - https://dripeaz.myshopify.com/
+🛍🔐 Store Password - DripEaz | Store Link - https://dripeaz.myshopify.com/
